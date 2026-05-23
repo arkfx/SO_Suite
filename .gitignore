@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+results/*
+!results/.gitkeep
+!results/README.md
+*.log
+.DS_Store
+Trabalho de Sistemas Operacionais.pdf

@@ -1,0 +1,3 @@
+processes,repetitions,cpu_used_mean,cpu_used_median,cpu_used_std,cpu_used_p95,mem_free_mean_mb,run_queue_mean,run_queue_p95,context_switches_mean,context_switches_p95,swap_in_mean,swap_out_mean,latency_mean_ms,latency_median_ms,latency_p95_ms,loadavg_mean,bogo_ops_per_second_mean,bogo_ops_per_second_std
+1,3,25.0,24.8,1.2,27.1,3500.0,1.1,2.0,1200.0,1400.0,0.0,0.0,1.5,1.4,2.3,0.75,1000.0,50.0
+
